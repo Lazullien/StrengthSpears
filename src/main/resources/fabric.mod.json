@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "strengthspears",
+	"version": "${version}",
+	"name": "StrengthSpears",
+	"description": "For the Spear's charge attack, Strength and Weakness now affect its damage. This is for some reason not the case in the base game, rendering the spears quite useless other than getting movement, now you can actually fight with them!",
+	"authors": [
+		"Lazullien"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/strengthspears/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"lazullien.strengthspears.StrengthSpears"
+		],
+		"client": [
+			"lazullien.strengthspears.client.StrengthSpearsClient"
+		]
+	},
+	"mixins": [
+		"strengthspears.mixins.json",
+		{
+			"config": "strengthspears.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": ">=26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
